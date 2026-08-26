@@ -15,7 +15,7 @@
 
     <link
         rel="stylesheet"
-        href="../style.css">
+        href="../Style.css">
 
 </head>
 
@@ -32,9 +32,7 @@
         <a
             href="../index.html"
             class="logo">
-
             MAP
-
         </a>
 
 
@@ -75,50 +73,40 @@
 
         <section class="detail-hero">
 
-
             <a
                 href="../index.html#experience"
                 class="back-link">
-
                 ← Back to Portfolio
-
             </a>
 
 
             <p class="section-label">
-
                 ENGINEERING EXPERIENCE
-
             </p>
 
 
             <h1>
-
                 AIAA Design / Build / Fly
-
             </h1>
 
 
             <p class="detail-subtitle">
-
-                Aerodynamic Design • CFD • Aircraft Performance •
-                Stability • Banner Payload Development
-
+                Aerodynamics • Aircraft Performance • CFD •
+                Stability • MATLAB • Banner Payload Development
             </p>
 
 
             <img
                 src="../images/dbf-plane-1.jpeg"
-                alt="AIAA Design Build Fly aircraft"
+                alt="UNC Charlotte AIAA Design Build Fly aircraft"
                 class="detail-hero-image">
-
 
         </section>
 
 
 
         <!-- ==================================================
-             OVERVIEW
+             PROJECT OVERVIEW
         =================================================== -->
 
         <section class="detail-section">
@@ -132,11 +120,23 @@
             </h2>
 
             <p>
-                Detailed project description will go here.
-                This section can explain the AIAA Design / Build /
-                Fly competition, the aircraft mission requirements,
-                design constraints, team objectives, and overall
-                engineering challenge.
+                The AIAA Design / Build / Fly competition challenged
+                our team to design, manufacture, test, and fly an
+                aircraft capable of completing three missions with
+                significantly different performance requirements.
+                The aircraft had to balance payload capability,
+                aerodynamic efficiency, stability, propulsion
+                performance, reliability, and mission-specific
+                constraints.
+            </p>
+
+            <p>
+                My work focused on the aerodynamic and performance
+                development of the aircraft. I combined analytical
+                modeling, MATLAB-based performance tools,
+                STAR-CCM+ simulations, physical testing, and flight
+                data to evaluate the aircraft as the design evolved
+                from early concepts to the final competition vehicle.
             </p>
 
         </section>
@@ -157,11 +157,48 @@
                 My Role
             </h2>
 
+
             <p>
-                Detailed description of my responsibilities will
-                go here, including aerodynamic design, aircraft
-                performance analysis, stability analysis, CFD,
-                and banner payload development.
+                I served as the <strong>Aerodynamics and Performance Lead</strong>
+                for UNC Charlotte's AIAA Design/Build/Fly team. I was
+                responsible for the aerodynamic development of the aircraft,
+                including airfoil selection, wing sizing, aerodynamic
+                performance modeling, stability analysis, CFD validation,
+                and evaluation of the aircraft throughout its expected
+                flight envelope.
+            </p>
+
+
+            <p>
+                I developed MATLAB tools to predict aircraft lift, drag,
+                stall behavior, takeoff performance, stability, and mission
+                capability. I also conducted a staged CFD validation process
+                in STAR-CCM+, progressing from airfoil analysis to
+                three-dimensional wing and full-aircraft simulations.
+                These models were used together to guide aerodynamic design
+                decisions as the aircraft evolved.
+            </p>
+
+
+            <p>
+                I was also responsible for the aerodynamic development and
+                analysis of the <strong>banner payload system</strong> used
+                for the competition's third mission. I created a MATLAB model
+                to predict banner drag across the expected flight-speed range
+                and then validated those predictions through physical drag
+                testing. The experimental measurements agreed with the MATLAB
+                predictions to within <strong>5 percent</strong>, providing
+                confidence that the model could be used to evaluate towing
+                conditions and mission performance.
+            </p>
+
+
+            <p>
+                Because aerodynamic decisions influenced the entire aircraft,
+                I worked closely with the structures, propulsion, controls,
+                manufacturing, and payload teams to ensure that aerodynamic
+                improvements remained structurally feasible, manufacturable,
+                stable, and compatible with the competition requirements.
             </p>
 
         </section>
@@ -182,19 +219,64 @@
                 Aerodynamic Design
             </h2>
 
+
             <p>
-                Detailed explanation of the aerodynamic design
-                process will go here, including airfoil selection,
-                wing sizing, aircraft configuration, aerodynamic
-                coefficients, and design trade studies.
+                The aerodynamic design process began by translating the
+                competition requirements into an aircraft configuration
+                capable of carrying the required payloads while maintaining
+                acceptable takeoff, cruise, maneuvering, and stability
+                characteristics. The final aircraft used a high-wing
+                configuration with a rectangular unswept wing, conventional
+                tail, single-motor propulsion system, and tricycle landing
+                gear.
             </p>
+
+
+            <p>
+                A major part of my work involved evaluating candidate
+                airfoils within the Reynolds number range expected during
+                competition flight. I compared several airfoils, including
+                <strong>SD7034, SD7062, SG6042, and Clark Y</strong>,
+                before selecting the <strong>SD7034</strong> for the main
+                wing. The comparison considered lift generation, drag
+                characteristics, stall behavior, and suitability for the
+                aircraft's low Reynolds number operating environment.
+            </p>
+
+
+            <p>
+                The horizontal and vertical stabilizers were developed around
+                the stability requirements of the complete aircraft. The final
+                configuration used <strong>NACA 0012 horizontal and vertical stabilizer</strong>.
+            </p>
+
+
+            <p>
+                I incorporated wing geometry, tail geometry, aircraft weight,
+                center of gravity, aerodynamic coefficients, and propulsion
+                characteristics into MATLAB models that allowed multiple
+                configurations to be evaluated efficiently. This made it
+                possible to study how changes in the aircraft affected stall
+                speed, drag, stability, takeoff performance, and mission
+                capability before committing to the final design.
+            </p>
+
+
+            <!--
+                FUTURE IMAGE IDEAS:
+
+                Airfoil comparison plot
+                Aircraft CAD
+                Wing geometry
+                MATLAB aerodynamic design plots
+            -->
 
         </section>
 
 
 
         <!-- ==================================================
-             CFD
+             CFD VALIDATION
         =================================================== -->
 
         <section class="detail-section">
@@ -207,19 +289,76 @@
                 CFD Validation
             </h2>
 
+
             <p>
-                This section will contain STAR-CCM+ simulations,
-                mesh development, boundary conditions, turbulence
-                modeling, convergence analysis, aerodynamic results,
-                and CFD images.
+                CFD was used to validate and supplement the analytical
+                aerodynamic models rather than replace them. I developed
+                a staged STAR-CCM+ simulation process in which the
+                computational complexity increased as the aircraft design
+                matured.
             </p>
+
+
+            <p>
+                The first stage consisted of
+                <strong>2D airfoil simulations</strong> used to investigate
+                candidate airfoils within the expected operating Reynolds
+                number range. These simulations supported the airfoil
+                selection process and provided aerodynamic data that could
+                be compared with theoretical and reference values.
+            </p>
+
+
+            <p>
+                The analysis then progressed to
+                <strong>3D wing simulations</strong>, allowing finite-wing
+                effects, induced drag, pressure distribution, and wingtip
+                flow structures to be examined. Wing and tail interaction
+                studies were also performed to better understand how the
+                lifting surfaces influenced one another and to support
+                assumptions used in the aircraft stability model.
+            </p>
+
+
+            <p>
+                The final stage involved
+                <strong>full-aircraft CFD simulations</strong> in
+                STAR-CCM+. These simulations incorporated the fuselage,
+                wing, tail surfaces, and propulsion-related effects to
+                evaluate the aerodynamic behavior of the complete aircraft.
+                The three-dimensional computational model used approximately
+                <strong>1.8 to 2.0 million cells</strong>.
+            </p>
+
+
+            <p>
+                At representative flight conditions, the simulations were
+                used to examine lift generation, aerodynamic drag, pressure
+                distribution, and major flow structures around the aircraft.
+                Comparing CFD results with the MATLAB performance models
+                provided an additional level of validation and helped
+                identify aerodynamic interactions that simplified analytical
+                methods could not fully capture.
+            </p>
+
+
+            <!--
+                FUTURE IMAGE IDEAS:
+
+                2D airfoil CFD
+                3D wing mesh
+                Wing pressure contour
+                Full-aircraft mesh
+                Full-aircraft pressure contour
+                Velocity streamlines
+            -->
 
         </section>
 
 
 
         <!-- ==================================================
-             PERFORMANCE
+             PERFORMANCE AND STABILITY
         =================================================== -->
 
         <section class="detail-section">
@@ -232,17 +371,75 @@
                 Performance & Stability
             </h2>
 
+
             <p>
-                Detailed aircraft performance and stability
-                calculations will go here.
+                I developed MATLAB-based performance models to predict
+                aircraft behavior across its expected operating envelope.
+                These models combined aerodynamic coefficients, aircraft
+                geometry, weight, propulsion capability, atmospheric
+                conditions, and competition requirements.
             </p>
+
+
+            <p>
+                The analysis included stall speed, takeoff performance,
+                lift and drag, induced drag, maximum speed, cruise
+                performance, turning performance, energy consumption,
+                center-of-gravity sensitivity, longitudinal static
+                stability, and mission capability.
+            </p>
+
+
+            <p>
+                The aircraft was designed around a takeoff stall speed of
+                approximately <strong>41 mph</strong>, with liftoff
+                occurring above stall speed to provide an appropriate
+                flight margin. The predicted maximum speed was approximately
+                <strong>62 mph</strong>, although the optimal mission
+                operating point depended on payload, energy consumption,
+                aerodynamic drag, and mission objectives rather than maximum
+                speed alone.
+            </p>
+
+
+            <p>
+                Payload loading could also shift the aircraft's center of
+                gravity, making stability analysis particularly important.
+                I evaluated multiple center-of-gravity positions and their
+                corresponding static margins to ensure that the aircraft
+                remained longitudinally stable under expected loading
+                conditions. The final configuration targeted a static margin
+                of approximately <strong>16 percent</strong>.
+            </p>
+
+
+            <p>
+                The MATLAB models were updated throughout the project as
+                aircraft geometry, measured weight, propulsion data, CFD
+                results, and testing information became available. This
+                allowed the analytical model to evolve alongside the
+                physical aircraft instead of remaining based solely on
+                early design assumptions.
+            </p>
+
+
+            <!--
+                FUTURE IMAGE IDEAS:
+
+                Stall speed plot
+                Takeoff distance plot
+                Drag polar
+                Performance envelope
+                Static margin / CG plot
+                Mission optimizer output
+            -->
 
         </section>
 
 
 
         <!-- ==================================================
-             BANNER
+             BANNER PAYLOAD
         =================================================== -->
 
         <section class="detail-section">
@@ -252,210 +449,329 @@
             </p>
 
             <h2>
-                Banner Payload Design
+                Banner Payload Design & Experimental Validation
             </h2>
 
+
             <p>
-                Detailed discussion of the banner payload system,
-                aerodynamic drag, deployment mechanism, testing,
-                and design decisions will go here.
+                Mission 3 introduced one of the most unusual aerodynamic
+                challenges of the competition. The aircraft was required
+                to deploy and tow a <strong>2 ft × 10 ft banner</strong>,
+                creating a large external aerodynamic load that significantly
+                changed the drag characteristics of the aircraft.
+            </p>
+
+
+            <p>
+                I was responsible for the aerodynamic modeling and analysis
+                of this system. I developed a
+                <strong>MATLAB banner drag model</strong> that predicted
+                the aerodynamic force generated by the banner as a function
+                of flight speed. This allowed me to estimate the additional
+                drag imposed on the aircraft and determine how the banner
+                would affect available thrust, flight speed, and overall
+                mission performance.
+            </p>
+
+
+            <p>
+                Rather than relying exclusively on theoretical predictions,
+                I designed the analysis around experimental validation.
+                Physical drag tests were performed on the banner, and the
+                measured forces were compared directly with the values
+                predicted by the MATLAB model. The experimental results
+                showed <strong>less than 5 percent error relative to the
+                predicted drag values</strong>.
+            </p>
+
+
+            <p>
+                This agreement provided strong validation of the model and
+                allowed it to be used with greater confidence when evaluating
+                the aircraft's banner-towing performance.
+            </p>
+
+
+            <p>
+                The validated model also demonstrated an important
+                operational tradeoff. Increasing airspeed provided greater
+                margin above stall, but banner drag increased rapidly with
+                velocity. Flying too quickly could therefore consume a
+                significant portion of the aircraft's available thrust.
+                The mission strategy required identifying a towing speed
+                that maintained safe, controllable flight while limiting
+                the aerodynamic penalty created by the banner.
+            </p>
+
+
+            <p>
+                This part of the project was especially valuable because it
+                connected theoretical aerodynamic modeling directly with
+                experimental testing and aircraft-level performance analysis.
+            </p>
+
+
+            <!--
+                FUTURE IMAGE IDEAS:
+
+                Banner photograph
+                Banner deployment system
+                Physical drag testing setup
+                MATLAB predicted drag curve
+                Experimental vs predicted drag graph
+            -->
+
+        </section>
+
+
+
+        <!-- ==================================================
+             COMPETITION MISSIONS INTRODUCTION
+        =================================================== -->
+
+        <section class="detail-section">
+
+            <p class="section-label">
+                COMPETITION
+            </p>
+
+            <h2>
+                Competition Missions
+            </h2>
+
+
+            <p>
+                The aircraft was designed around three competition missions,
+                each emphasizing a different aspect of aircraft performance.
+            </p>
+
+
+            <p>
+                <strong>Mission 1</strong> focused on demonstrating reliable
+                aircraft operation and completing the required flight profile
+                within the available flight window.
+            </p>
+
+
+            <p>
+                <strong>Mission 2</strong> required the aircraft to carry
+                passenger and cargo payload while completing laps within the
+                mission time. Aircraft weight, payload configuration,
+                aerodynamic efficiency, flight speed, and energy consumption
+                all influenced the achievable score. I developed MATLAB
+                mission-analysis tools to compare different payload and
+                flight strategies before competition.
+            </p>
+
+
+            <p>
+                <strong>Mission 3</strong> required the deployment and towing
+                of the 2 ft × 10 ft banner. The experimentally validated
+                banner drag model was incorporated into the mission analysis
+                to determine practical towing speeds and evaluate the effect
+                of the banner on available aircraft performance.
+            </p>
+
+
+            <p>
+                Together, the three missions required the aircraft to balance
+                reliability, payload capability, aerodynamic efficiency,
+                stability, propulsion performance, and mission-specific
+                requirements rather than optimizing around a single flight
+                condition.
             </p>
 
         </section>
 
-<!-- ==================================================
-     COMPETITION FLIGHT TESTING
-=================================================== -->
-
-<section class="detail-section">
-
-    <p class="section-label">
-        COMPETITION FLIGHTS
-    </p>
-
-    <h2>
-        AIAA Design / Build / Fly Competition Missions
-    </h2>
-
-    <p>
-        Placeholder text describing the aircraft's competition
-        flights. This section can explain the objectives of each
-        mission, aircraft configuration, payload requirements,
-        flight performance, and observations from each mission.
-    </p>
-
-
-    <div class="detail-video-list">
 
 
         <!-- ==================================================
-             MISSION 1
+             COMPETITION FLIGHT VIDEOS
         =================================================== -->
 
-        <div class="detail-video-entry">
+        <section class="detail-section">
 
-            <div class="detail-video-heading">
+            <p class="section-label">
+                COMPETITION FLIGHTS
+            </p>
 
-                <span class="detail-video-number">
-                    01
-                </span>
+            <h2>
+                Competition Flight Videos
+            </h2>
 
-                <div>
 
-                    <h3>
-                        Mission 1
-                    </h3>
+            <div class="detail-video-list">
 
-                    <p>
-                        Flight Qualification
+
+                <!-- ==================================================
+                     MISSION 1
+                =================================================== -->
+
+                <div class="detail-video-entry">
+
+
+                    <div class="detail-video-heading">
+
+                        <span class="detail-video-number">
+                            01
+                        </span>
+
+
+                        <div>
+
+                            <h3>
+                                Mission 1
+                            </h3>
+
+                            <p>
+                                Competition Flight
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="detail-youtube-wrapper">
+
+                        <iframe
+                            src="https://www.youtube.com/embed/3_VAdpviifA?start=13624&end=13790&rel=0"
+                            title="AIAA Design Build Fly Mission 1"
+                            loading="lazy"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            allowfullscreen>
+                        </iframe>
+
+                    </div>
+
+
+                    <p class="detail-video-description">
+                        Mission 1 focused on demonstrating reliable aircraft
+                        operation and completing the required competition
+                        flight profile.
                     </p>
 
                 </div>
 
-            </div>
 
 
-            <div class="detail-youtube-wrapper">
+                <!-- ==================================================
+                     MISSION 2
+                =================================================== -->
 
-                <iframe
-                    src="https://www.youtube.com/embed/3_VAdpviifA?start=13624&end=13790&rel=0"
-                    title="AIAA Design Build Fly Mission 1"
-                    loading="lazy"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                    allowfullscreen>
-                </iframe>
-
-            </div>
+                <div class="detail-video-entry">
 
 
-            <p class="detail-video-description">
+                    <div class="detail-video-heading">
 
-                Placeholder description for Mission 1. This section
-                can explain the mission requirements, aircraft
-                configuration, flight objectives, and observations
-                from the competition flight.
-
-            </p>
-
-        </div>
+                        <span class="detail-video-number">
+                            02
+                        </span>
 
 
+                        <div>
 
-        <!-- ==================================================
-             MISSION 2
-        =================================================== -->
+                            <h3>
+                                Mission 2
+                            </h3>
 
-        <div class="detail-video-entry">
+                            <p>
+                                Payload Mission
+                            </p>
 
-            <div class="detail-video-heading">
+                        </div>
 
-                <span class="detail-video-number">
-                    02
-                </span>
+                    </div>
 
-                <div>
 
-                    <h3>
-                        Mission 2
-                    </h3>
+                    <div class="detail-youtube-wrapper">
 
-                    <p>
-                        Payload Mission
+                        <iframe
+                            src="https://www.youtube.com/embed/A5Qnqu1VCVQ?start=7432&end=7670&rel=0"
+                            title="AIAA Design Build Fly Mission 2"
+                            loading="lazy"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            allowfullscreen>
+                        </iframe>
+
+                    </div>
+
+
+                    <p class="detail-video-description">
+                        Mission 2 required the aircraft to carry passenger
+                        and cargo payload while completing laps within the
+                        available mission time.
                     </p>
 
                 </div>
 
-            </div>
 
 
-            <div class="detail-youtube-wrapper">
+                <!-- ==================================================
+                     MISSION 3
+                =================================================== -->
 
-                <iframe
-                    src="https://www.youtube.com/embed/A5Qnqu1VCVQ?start=7432&end=7670&rel=0"
-                    title="AIAA Design Build Fly Mission 2"
-                    loading="lazy"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                    allowfullscreen>
-                </iframe>
-
-            </div>
+                <div class="detail-video-entry">
 
 
-            <p class="detail-video-description">
+                    <div class="detail-video-heading">
 
-                Placeholder description for Mission 2. This section
-                can describe the payload configuration, mission
-                strategy, aircraft performance, and lessons learned
-                from the flight.
-
-            </p>
-
-        </div>
+                        <span class="detail-video-number">
+                            03
+                        </span>
 
 
+                        <div>
 
-        <!-- ==================================================
-             MISSION 3
-        =================================================== -->
+                            <h3>
+                                Mission 3
+                            </h3>
 
-        <div class="detail-video-entry">
+                            <p>
+                                Banner System Demonstration
+                            </p>
 
-            <div class="detail-video-heading">
+                        </div>
 
-                <span class="detail-video-number">
-                    03
-                </span>
+                    </div>
 
-                <div>
 
-                    <h3>
-                        Mission 3
-                    </h3>
+                    <div class="detail-local-video">
 
-                    <p>
-                        Banner Mission
+                        <video
+                            controls
+                            preload="metadata">
+
+                            <source
+                                src="../videos/dbf-mission-3.mp4"
+                                type="video/mp4"
+
+                            Your browser does not support this video format.
+
+                        </video>
+
+                    </div>
+
+
+                    <p class="detail-video-description">
+                        Mission 3 involved deployment and towing of the
+                        2 ft × 10 ft banner. Unfavorable weather prevented
+                        the team from attempting the official scored Mission 3
+                        flight during competition, so this video demonstrates
+                        the banner system outside the official scored mission.
                     </p>
 
                 </div>
 
-            </div>
-
-
-            <div class="detail-local-video">
-
-                <video
-                    controls
-                    preload="metadata">
-
-                    <source
-                        src="../videos/dbf-mission-3.MOV"
-                        type="video/mp4">
-
-                    Your browser does not support HTML video.
-
-                </video>
 
             </div>
 
-
-            <p class="detail-video-description">
-
-                Placeholder description for Mission 3. This section
-                can explain the banner payload system, deployment
-                strategy, aerodynamic considerations, flight
-                performance, and the final competition result.
-
-            </p>
-
-        </div>
+        </section>
 
 
-    </div>
-
-</section>
 
         <!-- ==================================================
-             RESULTS
+             COMPETITION RESULTS
         =================================================== -->
 
         <section class="detail-section">
@@ -465,19 +781,67 @@
             </p>
 
             <h2>
-                Competition & Results
+                Competition Results
             </h2>
 
+
             <p>
-                Competition results, flight performance, lessons
-                learned, and final conclusions will go here.
+                After months of aerodynamic design, simulation,
+                manufacturing, testing, and flight preparation, our aircraft
+                competed during three days of the AIAA Design/Build/Fly
+                competition in Wichita, Kansas.
+            </p>
+
+
+            <p>
+                The team successfully completed the earlier stages of
+                competition and ultimately finished within the
+                <strong>top 40 teams</strong>. Unfortunately, unfavorable
+                weather conditions prevented us from attempting Mission 3
+                and demonstrating the banner system during an official
+                scored flight.
+            </p>
+
+
+            <p>
+                Our pre-competition mission analysis indicated that a
+                successful Mission 3 attempt would have materially improved
+                our overall score, making the inability to attempt the final
+                mission particularly significant.
+            </p>
+
+
+            <p>
+                Although we were unable to attempt the final mission, the
+                competition provided an opportunity to take the aircraft
+                from analytical models and CFD simulations to a real system
+                operating under competition conditions. It also provided
+                valuable lessons and design knowledge that can be carried
+                forward by future UNC Charlotte DBF teams.
+            </p>
+
+
+            <p>
+                For me, this project represented the complete engineering
+                process. I was able to take aerodynamic requirements through
+                theoretical modeling, MATLAB development, CFD analysis,
+                experimental validation, multidisciplinary design, flight
+                testing, and competition. The experience strengthened my
+                interest in aircraft aerodynamics and reinforced the
+                importance of validating computational predictions against
+                physical experiments whenever possible.
             </p>
 
         </section>
 
 
 
+        <!-- ==================================================
+             PAGE NAVIGATION
+        =================================================== -->
+
         <section class="detail-page-navigation">
+
 
             <a
                 href="../index.html#experience"
@@ -495,6 +859,7 @@
                 Next Project →
 
             </a>
+
 
         </section>
 

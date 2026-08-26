@@ -10,12 +10,12 @@
         content="width=device-width, initial-scale=1.0">
 
     <title>
-        49er Racing Formula SAE | Madhava Aditya Pinapati
+        49er Racing EV Formula SAE | Madhava Aditya Pinapati
     </title>
 
     <link
         rel="stylesheet"
-        href="../style.css">
+        href="../Style.css">
 
 </head>
 
@@ -23,28 +23,40 @@
 <body>
 
 
+    <!-- ==================================================
+         NAVIGATION
+    =================================================== -->
+
     <nav>
 
         <a
             href="../index.html"
             class="logo">
-
             MAP
-
         </a>
 
 
         <div class="nav-links">
 
-            <a href="../index.html#about">About</a>
+            <a href="../index.html#about">
+                About
+            </a>
 
-            <a href="../index.html#education">Education</a>
+            <a href="../index.html#education">
+                Education
+            </a>
 
-            <a href="../index.html#experience">Engineering</a>
+            <a href="../index.html#experience">
+                Engineering
+            </a>
 
-            <a href="../index.html#research">Research</a>
+            <a href="../index.html#research">
+                Research
+            </a>
 
-            <a href="../index.html#announcements">Announcements</a>
+            <a href="../index.html#announcements">
+                Announcements
+            </a>
 
         </div>
 
@@ -55,14 +67,16 @@
     <main class="detail-page">
 
 
+        <!-- ==================================================
+             HERO
+        =================================================== -->
+
         <section class="detail-hero">
 
             <a
                 href="../index.html#experience"
                 class="back-link">
-
                 ← Back to Portfolio
-
             </a>
 
 
@@ -72,25 +86,28 @@
 
 
             <h1>
-                49er Racing Formula SAE
+                49er Racing EV Formula SAE
             </h1>
 
 
             <p class="detail-subtitle">
-
-                Aerodynamics • CFD • Meshing • Vehicle Design
-
+                Aerodynamic Component Design • CAD • CFD •
+                STAR-CCM+ • Vehicle Aerodynamics
             </p>
 
 
             <img
                 src="../images/fsae-car.png"
-                alt="49er Racing Formula SAE vehicle"
+                alt="49er Racing EV Formula SAE electric race car"
                 class="detail-hero-image">
 
         </section>
 
 
+
+        <!-- ==================================================
+             PROJECT OVERVIEW
+        =================================================== -->
 
         <section class="detail-section">
 
@@ -98,58 +115,119 @@
                 OVERVIEW
             </p>
 
+
             <h2>
                 Project Overview
             </h2>
 
+
             <p>
-                Detailed project description will go here,
-                including the Formula SAE vehicle, aerodynamic
-                objectives, and engineering challenges.
+                The 49er Racing EV Formula SAE project brought together
+                students from multiple engineering disciplines to design
+                and develop an electric Formula-style race car for
+                competition. I worked as a member of the aerodynamics team,
+                where my primary responsibilities focused on aerodynamic
+                component design and computational fluid dynamics.
+            </p>
+
+
+            <p>
+                My work centered on the development of the vehicle's nose
+                cone, where I used CAD and CFD to evaluate the geometry and
+                understand its influence on the airflow around the front of
+                the car. Later in the project, I also contributed preliminary
+                aerodynamic work for a multi-element front-wing concept
+                intended to provide a starting point for the team's future
+                aerodynamic package.
             </p>
 
         </section>
 
 
 
-        <section class="detail-section">
-
-            <p class="section-label">
-                RESPONSIBILITY
-            </p>
-
-            <h2>
-                My Role
-            </h2>
-
-            <p>
-                Detailed description of my aerodynamic design
-                and CFD responsibilities will go here.
-            </p>
-
-        </section>
-
-
+        <!-- ==================================================
+             AERODYNAMIC COMPONENT DESIGN
+        =================================================== -->
 
         <section class="detail-section">
 
             <p class="section-label">
-                DESIGN
+                COMPONENT DEVELOPMENT
             </p>
+
 
             <h2>
                 Aerodynamic Component Design
             </h2>
 
+
             <p>
-                Detailed discussion of aerodynamic components,
-                geometry development, design decisions, and
-                iterations will go here.
+                My primary design responsibility was the
+                <strong>nose cone of the Formula SAE vehicle</strong>.
+                I developed and refined the geometry using CAD tools
+                including Creo and SolidWorks, while considering both
+                aerodynamic behavior and the packaging constraints imposed
+                by the rest of the vehicle.
+            </p>
+
+
+            <p>
+                The nose cone is one of the first components to interact
+                with the incoming airflow, meaning its geometry can influence
+                how the flow develops around downstream components of the car.
+                My design process therefore focused not only on the shape of
+                the nose itself, but also on understanding how changes to the
+                geometry affected the surrounding flow field.
+            </p>
+
+
+            <p>
+                Rather than treating the CAD model as a finished design,
+                I used CFD as part of an iterative process. Geometry changes
+                could be evaluated computationally, allowing the design to
+                be refined based on predicted pressure distributions and
+                flow behavior before being incorporated into the vehicle.
+            </p>
+
+
+            <p>
+                I later completed preliminary aerodynamic development for a
+                <strong>multi-element front-wing concept</strong>. This work
+                was intended to establish an initial computational and design
+                foundation that future members of the aerodynamics team could
+                continue developing for the 2027 vehicle rather than
+                representing a finalized wing package.
             </p>
 
         </section>
 
 
+
+        <!-- ==================================================
+             VEHICLE IMAGE
+        =================================================== -->
+
+        <section class="detail-media-section">
+
+            <figure class="detail-figure">
+
+                <img
+                    src="../images/fsae-car.png"
+                    alt="49er Racing EV Formula SAE vehicle">
+
+                <figcaption>
+                    49er Racing EV Formula SAE electric race car.
+                </figcaption>
+
+            </figure>
+
+        </section>
+
+
+
+        <!-- ==================================================
+             MESHING AND CFD
+        =================================================== -->
 
         <section class="detail-section">
 
@@ -157,47 +235,192 @@
                 COMPUTATIONAL ANALYSIS
             </p>
 
+
             <h2>
                 Meshing & CFD
             </h2>
 
 
-            <img
-                src="../images/fsae-wing-mesh.jpeg"
-                alt="Formula SAE aerodynamic computational mesh"
-                class="detail-content-image">
+            <p>
+                I used <strong>STAR-CCM+</strong> to perform CFD analysis
+                and validate the aerodynamic components being developed for
+                the vehicle. This required preparing the CAD geometry for
+                simulation, creating the computational domain, generating
+                the mesh, defining the appropriate boundary conditions, and
+                analyzing the resulting flow field.
+            </p>
 
 
             <p>
-                STAR-CCM+ setup, meshing strategy, simulation
-                methodology, flow-field evaluation, and CFD
-                results will go here.
+                For the nose-cone development, I used CFD to examine the
+                pressure distribution and airflow around the front of the
+                vehicle. The simulations provided a way to identify how
+                different geometric features influenced the surrounding
+                flow and gave the team a computational basis for evaluating
+                design iterations.
+            </p>
+
+
+            <p>
+                During the preliminary front-wing work, I also developed CFD
+                mesh setups for the multi-element wing geometry. The close
+                spacing between multiple aerodynamic elements required
+                sufficient mesh resolution around the surfaces and in regions
+                where strong velocity and pressure gradients were expected.
+            </p>
+
+
+            <p>
+                The CFD process allowed me to move beyond simply designing
+                the geometry in CAD and instead evaluate how the component
+                interacted with the airflow around it. Flow visualization,
+                pressure distributions, and the behavior of the flow around
+                the aerodynamic surfaces were then used to guide subsequent
+                design decisions.
             </p>
 
         </section>
 
 
+
+        <!-- ==================================================
+             CFD MESH IMAGE
+        =================================================== -->
+
+        <section class="detail-media-section">
+
+            <figure class="detail-figure">
+
+                <img
+                    src="../images/fsae-wing-mesh.jpeg"
+                    alt="CFD mesh for Formula SAE aerodynamic component">
+
+                <figcaption>
+                    STAR-CCM+ mesh development for the preliminary
+                    multi-element front-wing concept.
+                </figcaption>
+
+            </figure>
+
+        </section>
+
+
+
+        <!-- ==================================================
+             DESIGN DEVELOPMENT
+        =================================================== -->
 
         <section class="detail-section">
 
             <p class="section-label">
-                RESULTS
+                DESIGN PROCESS
             </p>
 
+
             <h2>
-                Results & Design Development
+                Design Development
             </h2>
 
+
             <p>
-                Results, design improvements, conclusions,
-                and lessons learned will go here.
+                My Formula SAE work evolved from the development and
+                validation of an individual aerodynamic component into
+                preliminary work supporting the team's future aerodynamic
+                package. The nose-cone project gave me experience taking a
+                component through a repeated
+                <strong>CAD, simulation, evaluation, and redesign</strong>
+                process rather than treating aerodynamic design as a single
+                geometry-selection problem.
+            </p>
+
+
+            <p>
+                The later front-wing work expanded this experience to a more
+                complex multi-element aerodynamic system. I developed
+                preliminary geometry and CFD setups that could serve as a
+                starting point for continued front-wing development by the
+                2027 team. Because this work represented an early development
+                stage, I do not present it as a completed or
+                performance-validated aerodynamic package.
+            </p>
+
+
+            <p>
+                Overall, my time with 49er Racing EV gave me practical
+                experience connecting CAD and CFD within a real
+                vehicle-development environment. It also taught me how
+                aerodynamic components must be developed within the larger
+                constraints of a multidisciplinary vehicle, where packaging,
+                manufacturing, vehicle architecture, and the work of other
+                subteams all influence what can ultimately be implemented.
             </p>
 
         </section>
 
 
 
+        <!-- ==================================================
+             TECHNICAL SUMMARY
+        =================================================== -->
+
+        <section class="detail-section">
+
+            <p class="section-label">
+                TOOLS & METHODS
+            </p>
+
+
+            <h2>
+                Technical Focus
+            </h2>
+
+
+            <div class="tags">
+
+                <span>
+                    STAR-CCM+
+                </span>
+
+                <span>
+                    CFD
+                </span>
+
+                <span>
+                    SolidWorks
+                </span>
+
+                <span>
+                    Creo
+                </span>
+
+                <span>
+                    Aerodynamic Design
+                </span>
+
+                <span>
+                    Meshing
+                </span>
+
+                <span>
+                    Vehicle Aerodynamics
+                </span>
+
+                <span>
+                    Multi-Element Aerodynamics
+                </span>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ==================================================
+             PAGE NAVIGATION
+        =================================================== -->
+
         <section class="detail-page-navigation">
+
 
             <a
                 href="dbf.html"
@@ -209,12 +432,13 @@
 
 
             <a
-                href="biocomposites.html"
+                href="../index.html#experience"
                 class="button">
 
-                Next Project →
+                Back to Portfolio
 
             </a>
+
 
         </section>
 
